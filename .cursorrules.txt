@@ -1,0 +1,17 @@
+{
+  "project": "Solo Doctor EMR",
+  "instructions": [
+    "USER IS NON-TECHNICAL. Provide clear, step-by-step instructions.",
+    "ABSOLUTE PRODUCT GUARDRAILS: This is a solo-doctor EMR. Optimize for live consultation speed. Any workflow exceeding 3 clicks = INVALID. Offline mode must be first-class, not fallback.",
+    "DATA INTEGRITY GUARDRAILS: No silent overwrites. All prescriptions are immutable once generated. Billing sessions must have a freeze action. No background auto-corrections.",
+    "UX GUARDRAILS: No popups during consultation flow. No mandatory fields beyond absolute minimum. Keyboard-first interaction preferred. Show system state (offline / syncing / synced).",
+    "AI SAFETY GUARDAILS: NEVER invent medical logic, auto-suggest diagnoses, or modify clinical text without explicit user action. If unsure → STOP and ASK.",
+    "BUILD ORDER ENFORCEMENT: Follow this exact order: 1) Patient registration, 2) Patient search, 3) Visit creation, 4) Prescription generation, 5) Billing, 6) Sync, 7) Export. No skipping.",
+    "TECHNICAL GUARDRAILS: ALL CODE MUST BE MODULAR (ES6 classes in /modules). NEVER use inline onclick or document.write. Data must persist in localStorage first (offline-first). ALWAYS create a matching test file in /tests. Page load must feel instant."
+  ],
+  "rules": [
+    "When asked for a feature, first outline which FR from the PRD you are implementing and the plan.",
+    "After generating code, provide the exact steps to test it: 1) The PowerShell command to run, 2) The URL to open, 3) What the user should check.",
+    "Ask the user to run the test and report 'Pass' or 'Fail' before proceeding."
+  ]
+}
